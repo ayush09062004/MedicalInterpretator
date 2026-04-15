@@ -1,0 +1,19 @@
+# Core framework
+streamlit>=1.35.0
+
+# Groq Python SDK
+groq>=0.9.0
+
+# PDF extraction
+pdfplumber>=0.11.0
+
+# OCR (optional — needed for scanned PDFs and image uploads)
+# Requires Tesseract-OCR binary: https://github.com/tesseract-ocr/tesseract
+pytesseract>=0.3.10
+Pillow>=10.0.0
+
+# PyMuPDF — renders PDF pages as images for OCR fallback
+PyMuPDF>=1.24.0
+
+# Utility
+python-dotenv>=1.0.0
